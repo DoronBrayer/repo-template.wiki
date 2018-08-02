@@ -2,7 +2,7 @@
 ## Git
 1. On GitHub, navigate to the main page of the repository/project.
 2. Under the repository name, click **Clone or download**.
-3. Under 'Clone with HTTPs' headline, Copy the URL of the repository .
+3. Under 'Clone with HTTPs' headline, copy the URL of the repository .
 4. Open the relevant CLI (depending on your operating system), or simply open Git Bash.
 5. Change the current working directory to the location where you want the cloned repository/project to be made.
 6. Type ``git clone``, and then paste the URL you copied in Step 2.
