@@ -1,6 +1,6 @@
 # Installation
 ## Git
-1. On GitHub, navigate to the main page of the repository.
+1. On GitHub, navigate to the main page of the repository/project.
 2. Under the repository name, click **Clone or download**.
 3. Under 'Clone with HTTPs' headline, Copy the URL of the repository .
 4. Open the relevant CLI (depending on your operating system), or simply open Git Bash.
