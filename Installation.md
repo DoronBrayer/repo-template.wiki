@@ -9,7 +9,7 @@
 ```
 git clone https://github.com/USERNAME/REPOSITORY-NAME
 ```
-7. Press **Enter**. Your local repository/project will be created (as a clone of the original one).
+7. Press **Enter**. Your local repository will be created (as a clone of the original one).
 
 
 
