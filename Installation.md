@@ -1,4 +1,5 @@
-# Git
+# Installation
+## Git
 1. On GitHub, navigate to the main page of the repository.
 2. Under the repository name, click **Clone or download**.
 3. Under 'Clone with HTTPs' headline, Copy the URL of the repository .
