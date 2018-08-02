@@ -1,5 +1,5 @@
 **Category A**  
-[Page 01](http://example.com)  
+[Page 01](/wiki/Page-01)  
 [Page 02](http://example.com)  
 [Page 03](http://example.com)  
 [Page 04](http://example.com)  
