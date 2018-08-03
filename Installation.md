@@ -28,7 +28,7 @@ Place the following within `<body>` element in your webpage.
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
 ## Download ready-to-use compiled code
-This doesn’t include documentation, source files, build tools, test tools, or any optional JavaScript dependencies (such as jQuery) - for distribution (a.k.a. dist).  
+This does NOT include documentation, source files, build tools, test tools, or any optional JavaScript dependencies (such as jQuery) - for distribution (a.k.a. dist).  
 [link](https://example.com)
 
 ## Download source files
