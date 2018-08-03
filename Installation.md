@@ -30,6 +30,8 @@ Place the following within `<body>` element in your webpage.
 ## Download ready-to-use compiled code
 This doesn’t include documentation, source files, build tools, test tools, or any optional JavaScript dependencies (such as jQuery).
 
+## Download source files
+This includes documentation, source files, build tools, test tools, or any optional JavaScript dependencies.
 [link](https://example.com)
 
 
