@@ -11,6 +11,22 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
 ```
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
 
+## NPM
+ Open the CLI and type
+```
+npm install <package_name>
+```
+
+## CDN
+Content Distribution Network hosts the packaged library with all compiled and minified components.
+Include the following in your webpage
+```
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/package-family/1.0.3/packagename.min.js">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/package-family/1.0.3/packagename.min.css"></script>
+```
+
+
+
 
 
 http://learnsemantic.com/guide/download.html
