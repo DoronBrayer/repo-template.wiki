@@ -21,8 +21,8 @@ npm install <package_name>
 Content Distribution Network hosts the packaged library with all compiled and minified components.
 Include the following in your webpage
 ```
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/package-family/1.0.3/packagename.min.js">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/package-family/1.0.3/packagename.min.css"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/package-family/1.0.3/filename.min.js">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/package-family/1.0.3/filename.min.css"></script>
 ```
 
 
