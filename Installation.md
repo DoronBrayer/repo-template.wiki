@@ -12,11 +12,15 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
 
 ## NPM
- Open the CLI and type
+Open the CLI and type
 ```
-npm install <package_name>
+npm install <package-name>
 ```
-
+## Yarn
+Open the CLI and type
+```
+yarn add <package-name>
+```
 ## CDN
 Content Distribution Network hosts the packaged library with all compiled and minified components.
 Simply place the following code within `<head>` element of your webpage.
