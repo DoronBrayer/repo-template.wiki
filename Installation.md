@@ -37,7 +37,7 @@ Place the following script at the bottom of the `<body>` element.
 This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, optional dependencies.
 [link](https://example.com)
 
-## Download the source code - for development and customization
+## Download the source code - for development & customization
 This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, optional dependencies.
 [link](https://example.com)
 
