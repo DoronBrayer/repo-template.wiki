@@ -33,12 +33,12 @@ Place the following script at the bottom of the `<body>` element.
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
-## Download ready-to-use compiled code
-This does NOT include documentation, source files, build tools, test tools, or any optional JavaScript dependencies (such as jQuery) - for distribution (a.k.a. dist).  
+## Download the compiled code - for distribution
+This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, optional dependencies.
 [link](https://example.com)
 
-## Download source files
-This includes documentation, source files, build tools, test tools, or any optional JavaScript dependencies - for development and customization.  
+## Download the source code - for development and customization
+This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, optional dependencies.
 [link](https://example.com)
 
 
