@@ -34,11 +34,11 @@ Place the following script at the bottom of the `<body>` element.
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
 ## Download the compiled code - for distribution
-This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, optional dependencies.
+This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified.
 [link](https://example.com)
 
 ## Download the source code - for development & customization
-This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, optional dependencies.
+This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies.
 [link](https://example.com)
 
 
