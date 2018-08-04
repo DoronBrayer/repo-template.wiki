@@ -19,10 +19,11 @@ npm install <package_name>
 
 ## CDN
 Content Distribution Network hosts the packaged library with all compiled and minified components.
-Place the following within `<head>` element in your webpage. 
+Simply place the following code within `<head>` element of your webpage.
 ```
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.js">
 ```
+Scripts (`<script>`) can be placed within the <body> element, or within the <head> element of an HTML document, or in both.
 Place the following within `<body>` element in your webpage. 
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
