@@ -23,8 +23,9 @@ Simply place the following code within `<head>` element of your webpage.
 ```
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.js">
 ```
-Scripts (`<script>`) can be placed within the `<body>` element, or within the `<head>` element of an HTML document, or in both.
-Place the following within `<body>` element in your webpage. 
+Scripts (`<script>`) can be placed within the `<body>` element, or within the `<head>` element of an HTML document, or in both.  
+Placing scripts at the bottom of the `<body>` element improves the display speed, because script compilation slows down the display.  
+Place the following script at the bottom of the `<body>` element.
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
