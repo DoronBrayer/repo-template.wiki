@@ -1,4 +1,3 @@
-# Installation
 ## Git
 1. On GitHub, navigate to the main page of the repository/project.
 2. Under the repository name, click **Clone or download**.
