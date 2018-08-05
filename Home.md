@@ -1,1 +1,1 @@
-## [README.md](repo-template/README.md)
+## [README.md](https://github.com/DoronBrayer/repo-template)
