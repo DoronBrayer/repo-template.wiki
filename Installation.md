@@ -22,23 +22,20 @@ Open the CLI and type
 yarn add <package-name>
 ```
 ## CDN
-Content Distribution Network hosts the packaged library with all compiled and minified components.
-Simply place the following code within `<head>` element of your webpage.
+Place the following code within `<head>` element of your HTML document.
 ```
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.js">
 ```
-Scripts (`<script>`) can be placed within the `<body>` element, or within the `<head>` element of an HTML document, or in both.  
-Placing scripts at the bottom of the `<body>` element improves the display speed, because script compilation slows down the display.  
-Place the following script at the bottom of the `<body>` element.
+Place the following script at the bottom of the `<body>` element of your HTML document.
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
-## Download the compiled code - for distribution
-This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified.
+## Download the compiled code - for production
+This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant folders of your webapp, and use it as is.  
 [link](https://example.com)
 
 ## Download the source code - for development & customization
-This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies.
+This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Use it to make your own ready-to-use edition.  
 [link](https://example.com)
 
 
