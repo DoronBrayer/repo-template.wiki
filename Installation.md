@@ -17,12 +17,12 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
 
 ## NPM
 1. Open the CLI
-2. Go to the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
+2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
 3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
 
 ## Yarn
 1. Open the CLI
-2. Go to the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
+2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
 3. Type **`yarn add <package-name>`**. The package will be instaled along with its dependencies.
 
 ## CDN
