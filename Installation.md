@@ -13,6 +13,7 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
    - Install Node.js
    - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
+   - Verify the installation by typing **`node --version`**
 
 
 ## NPM
@@ -41,6 +42,7 @@ This includes (or may include) inline comments, prologue comments, documentation
    - Install Node.js
    - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
+   - Verify the installation by typing **`node --version`**
 
 ## Download the compiled code - for production
 This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant folders of your webapp, and use it as is.  
