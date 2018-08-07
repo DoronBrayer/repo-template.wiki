@@ -3,26 +3,26 @@
 2. Under the repository description, click **Clone or download**.
 3. Under 'Clone with HTTPs' headline, copy the URL of the repository.
 4. Open the relevant CLI (depending on your operating system), or simply open Git Bash.
-5. Change the current working directory to the location where you want the cloned repository/project to be made.
+5. Go into the parent directory (the location where you want to place the repository) by typing cd c:\path\to\parent-of-project-name - insert the true path.
 6. Type **`git clone`**, and then paste the URL you copied in Step 2.
 ```
 git clone https://github.com/USERNAME/REPOSITORY-NAME
 ```
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
 8. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
-   - Install Node.js
+   - Install Node.js.
    - Verify the installation by typing **`node --version`**
-   - Go into your project directory by typing **`cd c:\path\to\project-name`** [insert the true path]
-   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory
+   - Go into your project directory by typing **`cd c:\path\to\project-name`**
+   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
 
 ## NPM
-1. Open the CLI
-2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
+1. Open the CLI.
+2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
 
 ## Yarn
-1. Open the CLI
-2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
+1. Open the CLI.
+2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`yarn add <package-name>`**. The package will be instaled along with its dependencies.
 
 ## CDN
@@ -38,10 +38,10 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Use it to make your own ready-to-use edition.  
 1. [Download the source code](https://example.com).
 2. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
-   - Install Node.js
+   - Install Node.js.
    - Verify the installation by typing **`node --version`**
-   - Go into your project directory by typing **`cd c:\path\to\project-name`** [insert the true path]
-   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory
+   - Go into your project directory by typing **`cd c:\path\to\project-name`**
+   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
 
 ## Download the compiled code - for production
 This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant directorys of your webapp, and use it as is.  
