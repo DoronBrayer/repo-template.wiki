@@ -23,7 +23,7 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
 ## Yarn
 1. Open the CLI.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
-3. Type **`yarn add <package-name>`**. The package will be instaled along with its dependencies.
+3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
 
 ## CDN
 Place the following code within `<head>` element of your HTML document.
