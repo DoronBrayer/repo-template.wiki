@@ -11,10 +11,9 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
 8. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
    - Install Node.js
+   - Verify the installation by typing **`node --version`**
    - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
-   - Verify the installation by typing **`node --version`**
-
 
 ## NPM
 1. Open the CLI
@@ -40,9 +39,9 @@ This includes (or may include) inline comments, prologue comments, documentation
 1. [Download the source code](https://example.com).
 2. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
    - Install Node.js
+   - Verify the installation by typing **`node --version`**
    - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
-   - Verify the installation by typing **`node --version`**
 
 ## Download the compiled code - for production
 This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant folders of your webapp, and use it as is.  
