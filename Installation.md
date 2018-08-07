@@ -9,9 +9,9 @@
 git clone https://github.com/USERNAME/REPOSITORY-NAME
 ```
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
-8. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
+8. - Download the relevant Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js).
    - Install Node.js.
-   - Verify the installation by typing **`node --version`**
+   - Verify the installation by typing **`node -v`**. The version number will be displayed - it will look like this: `v8.9.4`
    - Go into your project directory by typing **`cd c:\path\to\project-name`**
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
 
