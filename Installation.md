@@ -12,17 +12,17 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
 8. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
    - Install Node.js
    - Verify the installation by typing **`node --version`**
-   - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
+   - Go into your project directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
 
 ## NPM
 1. Open the CLI
-2. Go to the parent directory by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
+2. Go to the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
 3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
 
 ## Yarn
 1. Open the CLI
-2. Go to the parent directory by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
+2. Go to the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
 3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
 
 ## CDN
@@ -40,7 +40,7 @@ This includes (or may include) inline comments, prologue comments, documentation
 2. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
    - Install Node.js
    - Verify the installation by typing **`node --version`**
-   - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
+   - Go into your project directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
 
 ## Download the compiled code - for production
