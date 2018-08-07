@@ -3,7 +3,7 @@
 2. Under the repository description, click **Clone or download**.
 3. Under 'Clone with HTTPs' headline, copy the URL of the repository.
 4. Open the relevant CLI (depending on your operating system), or simply open Git Bash.
-5. Go into the parent directory (the location where you want to place the repository) by typing cd c:\path\to\parent-of-project-name
+5. Go into the parent directory (the location where you want to place the repository) by typing **`cd c:\path\to\parent-of-project-name`**
 6. In the parent directory, type **`git clone`**, and then paste the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
 8. - Download the relevant Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download).
