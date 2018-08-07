@@ -9,7 +9,7 @@
 git clone https://github.com/USERNAME/REPOSITORY-NAME
 ```
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
-8. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.Js)
+8. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
    - Install Node.js
    - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
@@ -38,7 +38,7 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 ## Download the source code - for development & customization
 This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Use it to make your own ready-to-use edition.  
 1. [Download the source code](https://example.com).
-2. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.Js)
+2. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
    - Install Node.js
    - Go to your project's directory by typing **`cd c:\path\to\project-name`** [insert the true path]
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
