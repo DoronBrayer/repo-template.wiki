@@ -10,7 +10,7 @@
    - Install Node.js.
    - Once installation is complete, verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
    - Go into your project directory by typing **`cd c:\path\to\project-name`**
-   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>You can view a list of all dependencies by typing **`npm list -depth 0`**
+   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of all dependencies by typing **`npm list -depth 0`***
 
 ## NPM
 1. Open the CLI.
