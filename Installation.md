@@ -13,7 +13,7 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
    - Install Node.js
    - Verify the installation by typing **`node --version`**
    - Go into your project directory by typing **`cd c:\path\to\project-name`** [insert the true path]
-   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
+   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory
 
 ## NPM
 1. Open the CLI
@@ -23,7 +23,7 @@ git clone https://github.com/USERNAME/REPOSITORY-NAME
 ## Yarn
 1. Open the CLI
 2. Go to the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`** [insert the true path]
-3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
+3. Type **`yarn add <package-name>`**. The package will be instaled along with its dependencies.
 
 ## CDN
 Place the following code within `<head>` element of your HTML document.
@@ -41,12 +41,8 @@ This includes (or may include) inline comments, prologue comments, documentation
    - Install Node.js
    - Verify the installation by typing **`node --version`**
    - Go into your project directory by typing **`cd c:\path\to\project-name`** [insert the true path]
-   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' folder
+   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory
 
 ## Download the compiled code - for production
-This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant folders of your webapp, and use it as is.  
+This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant directorys of your webapp, and use it as is.  
 [Download the compiled code](https://example.com).
-
-
-
-http://learnsemantic.com/guide/download.html
