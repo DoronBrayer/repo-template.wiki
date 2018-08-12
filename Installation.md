@@ -14,7 +14,8 @@
 ### Set your username and email address in Git
 - Set your username by typing **`git config --global user.name "Bruce Wayne"`**
 - Set your email address by typing **`git config --global user.email "bruce.wayne@wayneenterprises.com"`**
-<br><br>*Use your true details, of course. These details will be associated with any commit you create.
+
+<p>*Use your true details, of course. These details will be associated with any commit you create.</p>
 
 zzzzzz
 ### Node.js (including npm)
