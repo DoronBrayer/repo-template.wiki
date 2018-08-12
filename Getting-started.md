@@ -36,17 +36,18 @@
    - Go into your project directory by typing **`cd c:\path\to\project-name`**
    - In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
 
-## NPM
+## Installation
+### NPM
 1. Open the CLI.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
 
-## Yarn
+### Yarn
 1. Open the CLI.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
 
-## CDN
+### CDN
 Place the following code within `<head>` element of your HTML document.
 ```
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.js">
@@ -55,7 +56,7 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
-## Download the source code - for development & customization
+### Download the source code - for development & customization
 This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Use it to make your own ready-to-use edition.  
 1. [Download the source code](https://example.com).
 2. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
@@ -64,6 +65,6 @@ This includes (or may include) inline comments, prologue comments, documentation
    - Go into your project directory by typing **`cd c:\path\to\project-name`**
    - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
 
-## Download the compiled code - for production
+### Download the compiled code - for production
 This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant directorys of your webapp, and use it as is.  
 [Download the compiled code](https://example.com).
