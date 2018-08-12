@@ -6,7 +6,7 @@
 - Open **Windows PowerShell** or **macOS Terminal** (or Git Bash, if during installation you selected not to use Git from the default CLI)
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Git for Linux
-- From the terminal, install Git:<br>
+- Install Git via the terminal:<br>
   - In Ubuntu/Debian terminal type **`sudo apt-get update`** and then **`sudo apt-get install git`**
   - In Red Hat terminal type **`yum update`** and then **`yum install git `**
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
