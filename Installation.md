@@ -6,9 +6,9 @@
 - Open **Windows PowerShell** or **macOS Terminal** (or Git Bash, if during installation you selected not to use Git from the default CLI)
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 - Configure your Git username and email by typing:<br>**`git config --global user.name "Bruce Wayne"`**<br>And then:<br>**`git config --global user.email "bruce.wayne@wayneenterprises.com"`**<br>Use your true details, of course. These details will be associated with any commit you create.
-### Git for macOS
-zzzzzz
-### Git for Linux
+### Git for Ubuntu or Debian
+- From the terminal, install Git using ``apt-get``.<br>Type **`sudo apt-get update`** and then **`sudo apt-get install git`**
+
 zzzzzz
 ### Node.js (including npm)
 - Download the correct Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download).
