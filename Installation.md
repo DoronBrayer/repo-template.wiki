@@ -3,7 +3,7 @@
 - Download the correct [Git installer](https://git-scm.com/downloads) for your operating system via git-scm.com:<br>[Git installer for macOS](https://git-scm.com/download/mac) | [Git installer for Windows](https://git-scm.com/download/win)
 - Install Git:
 <br>When you've successfully started the installer, you should see the 'Git Setup' panel/window. Follow the 'Next' and 'Finish' prompts to complete the installation. The default options are pretty sensible for most users.
-- Open the CLI (or Git Bash, if during installation you selected not to use Git from the CLI)
+- Open Windows PowerShell or macOS Terminal (or Git Bash, if during installation you selected not to use Git from the default CLI)
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 - Configure your Git username and email by typing:<br>`git config --global user.name "Bruce Wayne"`<br>And then:<br>`git config --global user.email "bruce.wayne@wayneenterprises.com"`<br>Use your true details, of course. These details will be associated with any commit you create.
 ### Git for macOS
