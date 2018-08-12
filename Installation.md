@@ -5,7 +5,6 @@
 <br>When you've successfully started the installer, you should see the 'Git Setup' panel/window. Follow the 'Next' and 'Finish' prompts to complete the installation. The default options are pretty sensible for most users.
 - Open **Windows PowerShell** or **macOS Terminal** (or Git Bash, if during installation you selected not to use Git from the default CLI)
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
-- Configure your Git username and email by typing:<br>**`git config --global user.name "Bruce Wayne"`**<br>And then:<br>**`git config --global user.email "bruce.wayne@wayneenterprises.com"`**<br>Use your true details, of course. These details will be associated with any commit you create.
 ### Git for Linux
 - From the terminal, install Git:<br>
   - In Ubuntu/Debian terminal type **`sudo apt-get update`** and then **`sudo apt-get install git`**
