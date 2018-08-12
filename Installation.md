@@ -11,6 +11,10 @@
   - In Ubuntu/Debian terminal type **`sudo apt-get update`** and then **`sudo apt-get install git`**
   - In Red Hat terminal type **`yum update`** and then **`yum install git `**
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
+### Set your username and email address in Git
+- Set your username by typing **`git config --global user.name "Bruce Wayne"`**
+- Set your email address by typing **`git config --global user.email "bruce.wayne@wayneenterprises.com"`**
+<br>*Use your true details, of course. These details will be associated with any commit you create.
 
 zzzzzz
 ### Node.js (including npm)
