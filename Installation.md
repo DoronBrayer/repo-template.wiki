@@ -1,6 +1,6 @@
 ## Prerequisites
 ### Git for Windows
-- Download the correct [Git installer](https://git-scm.com/downloads) for your operating system via git-scm.com.
+- Download the correct [Git installer](https://git-scm.com/downloads) for your operating system via git-scm.com:<br>[Git installer for macOS](https://git-scm.com/download/mac) | [Git installer for Windows](https://git-scm.com/download/win)
 - Install Git:
 <br>When you've successfully started the installer, you should see the 'Git Setup' panel/window. Follow the 'Next' and 'Finish' prompts to complete the installation. The default options are pretty sensible for most users.
 - Open the CLI (or Git Bash, if during installation you selected not to use Git from the CLI)
