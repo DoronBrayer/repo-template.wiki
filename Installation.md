@@ -1,12 +1,15 @@
 ## Prerequisites
 ### Git for Windows
-zzzzz
+- Download the correct [Git installer](https://git-scm.com/downloads) for your operating system via git-scm.com.
+- Install Git:
+- Once installation is complete, verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
+- Go into your project directory by typing **`cd c:\path\to\project-name`**
 ### Git for macOS
 zzzzzz
 ### Git for Linux
 zzzzzz
 ### Node.js (including npm)
-- Download the relevant Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download).
+- Download the correct Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download).
 - Install Node.js.
 - Once installation is complete, verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
 - Go into your project directory by typing **`cd c:\path\to\project-name`**
