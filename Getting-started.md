@@ -22,7 +22,8 @@
 - Go into your project directory by typing **`cd c:\path\to\project-name`**
 - In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
 
-## Git
+## Installation
+### Git
 1. On GitHub, navigate to the main page of the repository/project.
 2. Under the repository description, click **Clone or download**.
 3. Under 'Clone with HTTPs' headline, copy the URL of the repository.
@@ -36,7 +37,6 @@
    - Go into your project directory by typing **`cd c:\path\to\project-name`**
    - In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
 
-## Installation
 ### NPM
 1. Open the CLI.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
