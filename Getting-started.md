@@ -7,8 +7,9 @@
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Git for Linux
 - Install Git via the terminal:<br>
-  - In Ubuntu/Debian terminal type **`sudo apt-get update`** and then **`sudo apt-get install git`**
-  - In Red Hat terminal type **`yum update`** and then **`yum install git `**
+  - Open the terminal
+  - Ubuntu/Debian/Mint/elementaryOS: First, update your system's package list by typing **`sudo apt-get update -y`** and then type **`sudo apt-get install -y git`**
+  - Fedora/openSUSE/CentOS/RHEL: First, update your system's package list by typing  **`sudo yum -y update`** and then type **`sudo yum -y install git`**<br>The `-y` flag is used to alert the system that we are aware that we are making changes, preventing the terminal from prompting us to confirm.
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Set your username and email address in Git
 - Set your username by typing **`git config --global user.name "Bruce Wayne"`**
