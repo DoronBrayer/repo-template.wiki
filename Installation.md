@@ -1,3 +1,17 @@
+## Prerequisites
+### Git for Windows
+zzzzz
+### Git for macOS
+zzzzzz
+### Git for Linux
+zzzzzz
+### Node.js (including npm)
+- Download the relevant Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download).
+- Install Node.js.
+- Once installation is complete, verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
+- Go into your project directory by typing **`cd c:\path\to\project-name`**
+- In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
+
 ## Git
 1. On GitHub, navigate to the main page of the repository/project.
 2. Under the repository description, click **Clone or download**.
