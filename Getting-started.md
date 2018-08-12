@@ -6,10 +6,10 @@
 - Open **Windows PowerShell** or **macOS Terminal** (or Git Bash, if during installation you selected not to use Git from the default CLI)
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Git for Linux
+- Open the terminal
 - Install Git via the terminal:<br>
-  - Open the terminal
-  - Ubuntu/Debian/Mint/elementaryOS: First, update your system's package list by typing **`sudo apt-get update -y`** and then type **`sudo apt-get install -y git`**
-  - Fedora/openSUSE/CentOS/RHEL: First, update your system's package list by typing  **`sudo yum -y update`** and then type **`sudo yum -y install git`**<br>The `-y` flag is used to alert the system that we are aware that we are making changes, preventing the terminal from prompting us to confirm.
+  - On Ubuntu/Debian/Mint/elementaryOS:<br>First, update your system's package list by typing **`sudo apt-get update -y`** and then type **`sudo apt-get install -y git`**
+  - On Fedora/openSUSE/CentOS/RHEL:<br>First, update your system's package list by typing  **`sudo yum -y update`** and then type **`sudo yum -y install git`**<br>The `-y` flag is used to alert the system that we are aware that we are making changes, preventing the terminal from prompting us to confirm.
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Set your username and email address in Git
 - Set your username by typing **`git config --global user.name "Bruce Wayne"`**
