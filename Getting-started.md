@@ -19,11 +19,9 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 - Open the terminal
 - For users of **Ubuntu** / **Debian** / **Linux Mint** / **elementary OS**:<br>First, add the Node.js repository by typing **`curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`**<br>Second, install Node.js by typing **`sudo apt-get install -y nodejs`**<br>
 - For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add the Node.js repository by typing **`curl --silent --location https://rpm.nodesource.com/setup_8.x | sudo bash -`**<br>Second, install Node.js by typing **`sudo yum -y install nodejs`**<br>
------<br>
-Notes<br>
------<br>
-*Change the version number accordingly: `setup_9.x` for Node.js 9, `setup_10.x` for Node.js 10, etcbr<br>
-*The repository above is built and hosted by NodeSource. Support can be found on GitHub at <a href="https://github.com/nodesource/distributions">nodesource/distributions</a>_
+*** Notes ***<br>
+(A) Change the version number accordingly: `setup_9.x` for Node.js 9, `setup_10.x` for Node.js 10, etc.<br>
+(B) The repository above is built and hosted by NodeSource. Support can be found on GitHub at <a href="https://github.com/nodesource/distributions">nodesource/distributions</a>.
 - Verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
 
 ### Node.js (including npm)
