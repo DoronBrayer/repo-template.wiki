@@ -7,7 +7,9 @@
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Git for Linux
 - Open the terminal
-- For users of Ubuntu / Debian / Linux Mint / elementary OS:<br>First, update your system's package list by typing **`sudo apt-get update -y`**<br>Second, install Git by typing **`sudo apt-get install -y git`**
+- For users of **Ubuntu** / **Debian** / **Linux Mint** / **elementary OS**:<br>First, update your system's package list by typing **`sudo apt-get update -y`**<br>Second, install Git by typing **`sudo apt-get install -y git`**<br>
+For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update your system's package list by typing  **`sudo yum -y update`**<br>Second, install Git by typing **`sudo yum -y install git`**
+- Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 - For users of Fedora / openSUSE / CentOS / RHEL:<br>First, update your system's package list by typing  **`sudo yum -y update`**<br>Second, install Git by typing **`sudo yum -y install git`**
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Set your username and email address in Git
