@@ -21,7 +21,8 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 - For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add the Node.js repository by typing **`curl --silent --location https://rpm.nodesource.com/setup_8.x | sudo bash -`**<br>Second, install Node.js by typing **`sudo yum -y install nodejs`**<br>
 *** Notes ***<br>
 (A) Change the version number accordingly: `setup_9.x` for Node.js 9, `setup_10.x` for Node.js 10, etc.<br>
-(B) The repository above is built and hosted by NodeSource. Support can be found on GitHub at <a href="https://github.com/nodesource/distributions">nodesource/distributions</a>.
+(B) The repository above is built and hosted by NodeSource. Support can be found on GitHub at <a href="https://github.com/nodesource/distributions">nodesource/distributions</a>.<br>
+(C) npm is bundled with Node.js.
 - Verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
 
 ### Node.js (including npm)
