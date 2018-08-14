@@ -10,8 +10,8 @@
 - For users of **Ubuntu** / **Debian** / **Linux Mint** / **elementary OS**:<br>First, update your system's package list by typing **`sudo apt-get update -y`**<br>Second, install Git by typing **`sudo apt-get install -y git`**<br>
 For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update your system's package list by typing  **`sudo yum -y update`**<br>Second, install Git by typing **`sudo yum -y install git`**
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
-### Set your username and email address in Git
-- Set your username by typing **`git config --global user.name "Bruce Wayne"`**
+### Git configuration (`git config`)
+- Set a Git username by typing **`git config --global user.name "Bruce Wayne"`**
 - Set your email address by typing **`git config --global user.email "bruce.wayne@wayneenterprises.com"`**
 <p>*Use your true details, of course. These details will be associated with any commit you create.</p>
 
