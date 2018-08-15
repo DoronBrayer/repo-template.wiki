@@ -51,21 +51,20 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 5. Go into the parent directory (the location where you want to place the repository) by typing the path to that directory, for example **`cd c:\path\to\parent-of-project-name`**
 6. In the parent directory, type **`git clone`**, and then paste the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
-8. - Download the relevant Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download).
-   - Install Node.js.
-   - Once installation is complete, verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
-   - Go into your project directory by typing **`cd c:\path\to\project-name`**
-   - In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
+8. Go into your project directory by typing **`cd c:\path\to\project-name`**
+9. In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
 
 ### NPM
-1. Open the CLI.
+1. Open the CLI, use it to run the following commands.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
+<p>*By default, packages are dropped into the 'node_modules' directory.</p>
 
 ### Yarn
 1. Open the CLI.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
+<p>*By default, packages are dropped into the 'node_modules' directory.</p>
 
 ### CDN
 Place the following code within `<head>` element of your HTML document.
