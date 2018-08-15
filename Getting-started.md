@@ -6,7 +6,7 @@
 - Open **Windows PowerShell** or **macOS Terminal** (or Git Bash, if during installation you selected not to use Git from the default CLI)
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
 ### Git for Linux
-- Open the terminal
+- Open the terminal, use it to run the following commands
 - For users of **Ubuntu** / **Debian** / **Linux Mint** / **elementary OS**:<br>First, update your system's package list by typing **`sudo apt-get update -y`**<br>Second, install Git by typing **`sudo apt-get install -y git`**<br>
 For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update your system's package list by typing  **`sudo yum -y update`**<br>Second, install Git by typing **`sudo yum -y install git`**
 - Verify the installation by typing **`git --version`**. The version number will be printed, for example `git version 2.17.1`.
@@ -16,7 +16,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 <p>*Use your true details, of course. These details will be associated with any commit you create.</p>
 
 ### Node.js for Linux
-- Open the terminal
+- Open the terminal, use it to run the following commands
 - For users of **Ubuntu** / **Debian** / **Linux Mint** / **elementary OS**:<br>First, add the Node.js repository by typing **`curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`**<br>Second, install Node.js by typing **`sudo apt-get install -y nodejs`**<br>
 - For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add the Node.js repository by typing **`curl --silent --location https://rpm.nodesource.com/setup_8.x | sudo bash -`**<br>Second, install Node.js by typing **`sudo yum -y install nodejs`**<br>
 *** Notes ***<br>
