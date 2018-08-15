@@ -16,7 +16,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 <p>*Use your true details, of course. These details will be associated with any commit you create.</p>
 
 ### Node.js for Windows & macOS
-- Download the correct and most recent **Node.js installer** directly from [Download | Node.js](https://nodejs.org/en/download/)
+- Download the correct (according to your OS) and most recent **Node.js installer** directly from [Nodejs.org - Downloads page](https://nodejs.org/en/download/)
 - Start the installer. The 'Node.js Setup' window will pop up.
 - Complete the installation by following the prompts ('Next' and 'Finish'). The default options are pretty sensible for most users.<br>
 *** Notes ***<br>
