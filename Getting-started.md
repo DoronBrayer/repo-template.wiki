@@ -68,15 +68,13 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
-### Download the source code - for development & customization
-This includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Use it to make your own ready-to-use edition.  
-1. [Download the source code](https://example.com).
-2. - Download Node.js via [NodeJS.org](https://nodejs.org/en/download) (the official website of Node.js)
-   - Install Node.js.
-   - Verify the installation by typing **`node --version`**
-   - Go into your project directory by typing **`cd c:\path\to\project-name`**
-   - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
+### Download the source code - for development & customization  
+- [Download the source code](https://example.com).
+- Extract the downloaded bundle (usually .zip or .tar) into your preferred location. This location will be used as the project directory. 
+- Go into your project directory by typing **`cd c:\path\to\project-name`**
+- Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
+<p>*This bundle includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Use it to make your own ready-to-use edition.</p>
 
 ### Download the compiled code - for production
-This does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant directorys of your webapp, and use it as is.  
+This bundle does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant directorys of your webapp, and use it as is.  
 [Download the compiled code](https://example.com).
