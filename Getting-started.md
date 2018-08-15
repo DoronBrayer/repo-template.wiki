@@ -35,13 +35,6 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 (C) [npm](https://www.npmjs.com) is bundled with Node.js.
 - Verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
 
-### Node.js (including npm)
-- Download the correct Node.js installer for your operating system via [NodeJS.org](https://nodejs.org/en/download).
-- Install Node.js.
-- Once installation is complete, verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
-- Go into your project directory by typing **`cd c:\path\to\project-name`**
-- In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
-
 ## Installation
 ### Git
 1. On GitHub, navigate to the main page of the repository/project.
