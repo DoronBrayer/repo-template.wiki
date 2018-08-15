@@ -36,7 +36,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 - Verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
 
 ## Installation
-### Git
+### Installation via Git
 1. On GitHub, navigate to the main page of the repository/project.
 2. Under the repository description, click **Clone or download**.
 3. Under 'Clone with HTTPs' headline, copy the URL of the repository.
@@ -47,19 +47,19 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 8. Go into your project directory by typing **`cd c:\path\to\project-name`**
 9. In the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
 
-### NPM
+### npm: Installation as an add-on, instead of a standalone project
 1. Open the CLI, use it to run the following commands.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
 
-### Yarn
+### Yarn: Installation as an add-on, instead of a standalone project
 1. Open the CLI.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
 3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
 
-### CDN
+### CDN - for a quick and easy usage
 Place the following code within `<head>` element of your HTML document.
 ```
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.js">
