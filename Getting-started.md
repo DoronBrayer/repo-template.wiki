@@ -54,7 +54,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
 
 ### Yarn: Installation as an add-on, instead of a standalone project
-1. Open the CLI.
+1. Open the CLI, use it to run the following commands.
 2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-projects`**
 3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
