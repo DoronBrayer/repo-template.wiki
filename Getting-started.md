@@ -72,7 +72,7 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 - [Download the source code](https://example.com).
 - Extract the downloaded bundle (usually .zip or .tar) into your preferred location. This location will be used as the project directory. 
 - Go into your project directory by typing **`cd c:\path\to\project-name`**
-- Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
+- Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).
 <p>*This bundle includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Use it to make your own ready-to-use edition.</p>
 
 ### Download the compiled code - for production
