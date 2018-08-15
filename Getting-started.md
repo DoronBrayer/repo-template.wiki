@@ -15,6 +15,13 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 - Set your email address by typing **`git config --global user.email "bruce.wayne@wayneenterprises.com"`**
 <p>*Use your true details, of course. These details will be associated with any commit you create.</p>
 
+### Node.js for Windows & macOS
+- Download the correct and most recent **Node.js installer** directly from [Download | Node.js](https://nodejs.org/en/download/)
+- Start the installer. The 'Node.js Setup' window will pop up.
+- Complete the installation by following the prompts ('Next' and 'Finish'). The default options are pretty sensible for most users.
+- Open **Windows PowerShell** or **macOS Terminal**, use it to run the following command.
+- Verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
+
 ### Node.js for Linux
 - Open the terminal, use it to run the following commands.
 - For users of **Ubuntu** / **Debian** / **Linux Mint** / **elementary OS**:<br>First, add the Node.js repository by typing **`curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`**<br>Second, install Node.js by typing **`sudo apt-get install -y nodejs`**<br>
