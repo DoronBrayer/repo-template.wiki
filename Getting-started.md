@@ -18,7 +18,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 ### Node.js for Windows & macOS
 - Download the correct and most recent **Node.js installer** directly from [Download | Node.js](https://nodejs.org/en/download/)
 - Start the installer. The 'Node.js Setup' window will pop up.
-- Complete the installation by following the prompts ('Next' and 'Finish'). The default options are pretty sensible for most users.
+- Complete the installation by following the prompts ('Next' and 'Finish'). The default options are pretty sensible for most users.<br>
 *** Notes ***<br>
 (A) The setup automatically modifies the PATH variables in Windows, so that you can run npm commands from Windows PowerShell (or CMD, if you will).<br>
 (B) [npm](https://www.npmjs.com) is bundled with Node.js.
