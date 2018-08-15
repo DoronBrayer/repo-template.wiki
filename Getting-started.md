@@ -70,11 +70,11 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 ```
 ### Download the source code - for development & customization  
 - [Download the source code](https://example.com).
-- Extract the downloaded bundle (usually .zip or .tar) into your preferred location. This location will be used as the project directory. 
+- Extract the project directory from the downloaded bundle (usually .zip or .tar), place it in your preferred location.
 - Go into your project directory by typing **`cd c:\path\to\project-name`**
 - Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).
 <p>*This bundle includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Use it to make your own ready-to-use edition.</p>
 
 ### Download the compiled code - for production
-This bundle does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Also, many files are (or may be) minified. Simply copy the files to the relevant directorys of your webapp, and use it as is.  
+This bundle does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Also, many files are (or may be) minified. Place the files in the relevant directory, and use it as is.  
 [Download the compiled code](https://example.com).
