@@ -41,7 +41,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 2. Under the repository description, click **Clone or download**.
 3. Under 'Clone with HTTPs' headline, copy the URL of the repository.
 4. Open the relevant CLI (depending on your operating system), or simply open Git Bash.
-5. Go into the parent directory (the location where you want to place the repository) by typing the path to that directory, for example **`cd c:\path\to\parent-of-project-name`**
+5. Go into the parent directory (the location where you want to place the repository) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects`**
 6. In the parent directory, type **`git clone`**, and then paste the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**
 7. Press **Enter**. Your local repository will be created (as a clone of the original one).
 8. Go into your project directory by typing **`cd c:\path\to\project-name`**
@@ -49,13 +49,13 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 
 ### npm: Installation as an add-on, instead of a standalone project
 1. Open the CLI, use it to run the following commands.
-2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
+2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-projects`**
 3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
 
 ### Yarn: Installation as an add-on, instead of a standalone project
 1. Open the CLI.
-2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-project-name`**
+2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-projects`**
 3. Type **`yarn add <package-name>`**. The package will be installed along with its dependencies.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
 
