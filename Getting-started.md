@@ -20,7 +20,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 - Start the installer. The 'Node.js Setup' window will pop up.
 - Complete the installation by following the prompts ('Next' and 'Finish'). The default options are pretty sensible for most users.<br>
 *** Notes ***<br>
-(A) The setup automatically modifies the PATH variables in Windows, so that you can run npm commands from Windows PowerShell (or CMD, if you will).<br>
+(A) The installer automatically modifies the `Path` variable in Windows, so that you can run npm commands from PowerShell (or CMD, if you will).<br>
 (B) [npm](https://www.npmjs.com) is bundled with Node.js.
 - Open **Windows PowerShell** or **macOS Terminal**, use it to run the following command.
 - Verify the installation by typing **`node -v`**. The version number will be printed, for example `v8.9.4`.
