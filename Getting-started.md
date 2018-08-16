@@ -45,7 +45,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add th
 - Go into the parent directory (the location where you want to place the repository) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects`**
 - From within the parent directory, initiate the cloning process by typing **`git clone`** and pasting the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**. A local repository will be created (as a clone of the original repo) in the parent directory.
 - Go into the local repository (a.k.a. project directory) by typing the path to that directory, for example **`cd c:\path\to\project-name`**
-- From within the local repository (a.k.a. project directory), install the dependencies by typing **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).<br>
+- From within the local repository (a.k.a. project directory), install the dependencies by typing **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.<br>
 <p>*Keep the local repository synchronized with the original repository by typing the relevant Git commands, such as <code>git pull</code><br>
 *View a list of dependencies by typing <code>npm list -depth 0</code></p>
 
@@ -72,7 +72,7 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 - [Download the source code](https://example.com).
 - Extract the project directory from the downloaded bundle (usually .zip or .tar), place it in your preferred location.
 - Go into your project directory by typing **`cd c:\path\to\project-name`**
-- Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).
+- Type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
 <p>*This bundle includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Use it to make your own ready-to-use edition.</p>
 
 ### Download the compiled code - for production
