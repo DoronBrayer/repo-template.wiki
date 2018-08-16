@@ -46,7 +46,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add th
 - Go into the local repository (a.k.a. project directory) by typing the path to that directory, for example **`cd c:\path\to\project-name`**
 - From within the local repository (a.k.a. project directory), type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).<br>
 <p>*Keep the local repository synchronized with the original repository by typing the relevant Git commands, such as <code>git pull</code><br>
-*View a list of dependencies by typing **`npm list -depth 0`**</p>
+*View a list of dependencies by typing <code>npm list -depth 0</code></p>
 
 ### Installation via package manager
 - Open the CLI, use it to run the following commands.
