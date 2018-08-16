@@ -39,12 +39,14 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add th
 ### Installation via Git
 - On GitHub, navigate to the main page of the repository/project.
 - Under the repository description, click **Clone or download**.
-- Under 'Clone with HTTPs' headline, copy the URL of the repository.
+- Copy the URL of the repository.
 - Open the relevant CLI (depending on your operating system), or simply open Git Bash.
 - Go into the parent directory (the location where you want to place the repository) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects`**
-- From within the parent directory, initiate the cloning process by typing **`git clone`** and pasting the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**. Your local repository will be created (as a clone of the original one) in the parent directory.
-- Go into your project directory by typing the path to that directory, for example **`cd c:\path\to\project-name`**
-- From within the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
+- From within the parent directory, initiate the cloning process by typing **`git clone`** and pasting the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**. A local repository will be created (as a clone of the original repo) in the parent directory.
+- Go into the local repository (a.k.a. project directory) by typing the path to that directory, for example **`cd c:\path\to\project-name`**
+- From within the local repository (a.k.a. project directory), type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).<br>
+*Keep the local repository synchronized with the original repository by typing the relevant Git commands, such as ``git pull``<br>
+*You can view a list of dependencies by typing **`npm list -depth 0`**
 
 ### Installation via package manager
 - Open the CLI, use it to run the following commands.
