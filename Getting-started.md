@@ -40,7 +40,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add th
 - On GitHub, navigate to the main page of the repository/project.
 - Under the repository description, click **Clone or download**.
 - Copy the URL of the repository.
-- Open the relevant CLI (depending on your operating system), or simply open Git Bash.
+- Open the CLI (or Git Bash, if you will), use it to run the following commands. 
 - Go into the parent directory (the location where you want to place the repository) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects`**
 - From within the parent directory, initiate the cloning process by typing **`git clone`** and pasting the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**. A local repository will be created (as a clone of the original repo) in the parent directory.
 - Go into the local repository (a.k.a. project directory) by typing the path to that directory, for example **`cd c:\path\to\project-name`**
