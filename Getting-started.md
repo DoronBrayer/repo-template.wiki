@@ -46,20 +46,15 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add th
 - Go into your project directory by typing the path to that directory, for example **`cd c:\path\to\project-name`**
 - From within the project directory, type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).<br>*You can view a list of dependencies by typing **`npm list -depth 0`**
 
-### npm: Installation as an add-on, instead of a standalone project
-1. Open the CLI, use it to run the following commands.
-2. Go into the parent directory (the location where you want to place the package directory) by typing **`cd c:\path\to\parent-of-projects`**
-3. Type **`npm install <package-name>`**. The package will be installed along with its dependencies.
-<p>*By default, packages are dropped into the 'node_modules' directory.</p>
-
-### Yarn: Installation as an add-on, instead of a standalone project
-1. Open the CLI, use it to run the following commands.
-2. Go into the relevant directory (the location where you want to place the package directory) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects\project-name`**
-3. For **npm** users:<br>From within the directory, type **`npm install <package-name>`**<br> 
+### Installation via package manager
+- Open the CLI, use it to run the following commands.
+- Go into the relevant directory (the location where you want to place the package directory) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects\project-name`**
+- For **npm** users:<br>From within the directory, type **`npm install <package-name>`**<br> 
 For **Yarn** users:<br>
 From within the directory, type **`yarn add <package-name>`**<br>
 The package will be installed along with its dependencies, which results in this kind of path: `c:\path\to\parent-of-projects\project-name\node_modules\package-name`.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
+<p>*Use this installation only for enhancing an existing project. If you're intend to use the components as a standalone project, you should use another method of installation.</p>
 
 ### CDN - for a quick and easy usage
 Place the following code within `<head>` element of your HTML document.
