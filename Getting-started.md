@@ -54,7 +54,7 @@ For **Yarn** users:<br>
 From within the directory, type **`yarn add <package-name>`**<br>
 The package will be installed along with its dependencies, which results in this kind of path: `c:\path\to\parent-of-projects\project-name\node_modules\package-name`.
 <p>*By default, packages are dropped into the 'node_modules' directory.<br>
-*Use this installation only for enhancing an existing project. If you're intend to use the components as a standalone project, you should use another method of installation.</p>
+*Use this installation only for enhancing an existing project. If you intend to use the components as a standalone project, you should use another method of installation.</p>
 
 ### CDN - for a quick and easy usage
 Place the following code within `<head>` element of your HTML document.
