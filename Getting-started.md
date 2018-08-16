@@ -69,12 +69,12 @@ Place the following script at the bottom of the `<body>` element of your HTML do
 <script src="https://cdnjs.cloudflare.com/ajax/libs/packagename/1.0.3/filename.min.css"></script>
 ```
 ### Download the source code - for development & customization  
-- [Download the source code](https://example.com).
+- [Download the bundle - source code](https://example.com).
 - Extract the directory from the downloaded bundle (usually .zip or .tar), place it in your preferred location.
 - Go into the extracted directory (a.k.a. project directory) by typing the path to that directory, for example **`cd c:\path\to\project-name`**
 - From within the extracted directory (a.k.a. project directory), install the dependencies by typing **`npm install`**. The dependencies will be installed in the local 'node_modules' directory.
 <p>*This bundle includes (or may include) inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Use it to make your own ready-to-use edition.</p>
 
 ### Download the compiled code - for production
-This bundle does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Also, many files are (or may be) minified. Place the files in the relevant directory, and use it as is.  
-[Download the compiled code](https://example.com).
+[Download the bundle - compiled code](https://example.com).
+<p>*This bundle does NOT include inline comments, prologue comments, documentation, reports, build tools, test tools, documents (.md, .txt, .pdf, .odt), vendor libraries, optional dependencies. Also, many files are (or may be) minified. Place the files in the relevant directory, and use it as is.</p>
