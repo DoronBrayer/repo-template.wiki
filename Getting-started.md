@@ -45,7 +45,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add th
 - From within the parent directory, initiate the cloning process by typing **`git clone`** and pasting the URL you copied in Step 2, for example **`git clone https://github.com/USERNAME/REPOSITORY-NAME`**. A local repository will be created (as a clone of the original repo) in the parent directory.
 - Go into the local repository (a.k.a. project directory) by typing the path to that directory, for example **`cd c:\path\to\project-name`**
 - From within the local repository (a.k.a. project directory), type **`npm install`**. The dependencies will be installed in the local 'node_modules' directory (which is located in your project directory).<br>
-<p>*Keep the local repository synchronized with the original repository by typing the relevant Git commands, such as ``git pull``<br>
+<p>*Keep the local repository synchronized with the original repository by typing the relevant Git commands, such as `git pull`<br>
 *View a list of dependencies by typing **`npm list -depth 0`**</p>
 
 ### Installation via package manager
