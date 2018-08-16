@@ -28,7 +28,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 ### Node.js for Linux
 - Open the terminal, use it to run the following commands.
 - For users of **Ubuntu** / **Debian** / **Linux Mint** / **elementary OS**:<br>First, add the Node.js repository by typing **`curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`**<br>Second, install Node.js by typing **`sudo apt-get install -y nodejs`**<br>
-- For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add the Node.js repository by typing **`curl --silent --location https://rpm.nodesource.com/setup_8.x | sudo bash -`**<br>Second, install Node.js by typing **`sudo yum -y install nodejs`**<br>
+For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add the Node.js repository by typing **`curl --silent --location https://rpm.nodesource.com/setup_8.x | sudo bash -`**<br>Second, install Node.js by typing **`sudo yum -y install nodejs`**<br>
 *** Notes ***<br>
 (A) Change the version number accordingly: `setup_9.x` for Node.js 9, `setup_10.x` for Node.js 10, etc.<br>
 (B) The repository above is built and hosted by [NodeSource](https://nodesource.com). Support can be found on GitHub at [nodesource/distributions](https://github.com/nodesource/distributions).<br>
@@ -55,8 +55,8 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, update
 ### Yarn: Installation as an add-on, instead of a standalone project
 1. Open the CLI, use it to run the following commands.
 2. Go into the relevant directory (the location where you want to place the package directory) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects\project-name`**
-3. For npm (the default package manager) users:<br>From within the directory, type **`npm install <package-name>`**<br> 
-For Yarn users:
+3. For **npm** (the default package manager) users:<br>From within the directory, type **`npm install <package-name>`**<br> 
+For **Yarn** users:
 From within the directory, type **`yarn add <package-name>`**<br>
 The package will be installed along with its dependencies, which results in this kind of path: `c:\path\to\parent-of-projects\project-name\node_modules\package-name`.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
