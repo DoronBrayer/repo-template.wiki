@@ -56,7 +56,7 @@ For users of **Fedora** / **openSUSE** / **CentOS** / **RHEL**:<br>First, add th
 1. Open the CLI, use it to run the following commands.
 2. Go into the relevant directory (the location where you want to place the package directory) by typing the path to that directory, for example **`cd c:\path\to\parent-of-projects\project-name`**
 3. For **npm** users:<br>From within the directory, type **`npm install <package-name>`**<br> 
-For **Yarn** users:
+For **Yarn** users:<br>
 From within the directory, type **`yarn add <package-name>`**<br>
 The package will be installed along with its dependencies, which results in this kind of path: `c:\path\to\parent-of-projects\project-name\node_modules\package-name`.
 <p>*By default, packages are dropped into the 'node_modules' directory.</p>
